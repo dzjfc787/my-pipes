@@ -1,3 +1,6 @@
+# Customized by dzjfc
+# Modified: December 2, 2026
+# Stage 2 Mission
 #!/usr/bin/env bash
 # pipes.sh: Animated pipes terminal screensaver.
 # https://github.com/pipeseroni/pipes.sh
